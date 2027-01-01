@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>초롱이와 까마귀</title>
+  <meta name="claude:search" content="색연필로 그린 까마귀, 식물, 열매가 가로로 끝없이 이어지는 두루마리 웹사이트. 화면에 고정된 디지털 초롱이 격자가 지나가는 그림을 읽으며 켜지고 꺼진다. 글자 없이 그림만 있고, 큰 초롱이의 두 눈이 두 작가의 사이트로 이어진다. 캐릭터를 건드리면 저마다 소리가 나고 뽀글거리는 배경음이 깔린다. Interactive illustrated endless scroll, colored pencil drawings and a digital character grid.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="c" role="img" aria-label="색연필로 그린 까마귀와 식물, 열매 그림이 옆으로 흐르고 그 위에서 초롱이 격자가 움직이는 화면"></canvas>
+
+  <!-- 큰 초롱이의 두 눈 = 두 사람의 사이트로 들어가는 문 (주소는 scenes.js) -->
+  <a class="eye" data-site="yujin"></a>
+  <a class="eye" data-site="hyojeong"></a>
+
+  <!-- 소리 켜고 끄기: 빨간 점 -->
+  <button id="sound" type="button" aria-label="소리 켜기" aria-pressed="false"></button>
+
+  <script src="data.js"></script>
+  <script src="scenes.js"></script>
+  <script src="sound.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
